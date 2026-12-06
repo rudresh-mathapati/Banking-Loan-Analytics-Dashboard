@@ -1,0 +1,5 @@
+Dataset: Cleaned_Banking_Loan_Data.xlsx
+
+This folder contains the cleaned banking loan dataset used for the Banking Loan Analytics Dashboard project.
+
+The dataset was prepared using Microsoft Excel and used in Power BI for data modeling, DAX calculations, and interactive visualization.
