@@ -143,7 +143,7 @@ The dashboard provides business insights into lending performance, repayment tre
 
 Provides an overview of loan amounts, collections, total loans, and state-wise loan distribution.
 
-![Executive Overview Dashboard](screenshots/dashboard-1.png)
+![Dashboard 1 - Executive Overview](Dashboard_1_Executive_Overview.png)
 
 ---
 
@@ -151,7 +151,7 @@ Provides an overview of loan amounts, collections, total loans, and state-wise l
 
 Analyzes branch-level revenue, unverified loans, delinquency, defaults, customer age groups, loan status, and maturity distribution.
 
-![Branch Performance and Risk Dashboard](screenshots/dashboard-2.png)
+![Dashboard 2 - Branch Performance and Risk Analysis](Dashboard_2_Branch_Performance_Risk_Analysis.png)
 
 ---
 
@@ -159,7 +159,7 @@ Analyzes branch-level revenue, unverified loans, delinquency, defaults, customer
 
 Displays interest revenue, default counts, delinquent clients, credit grade distribution, product groups, and monthly disbursement trends.
 
-![Credit Grade and Trend Dashboard](screenshots/dashboard-3.png)
+![Dashboard 3 - Credit Grade and Monthly Trends](Dashboard_3_Credit_Grade_Monthly_Trends.png)
 
 ---
 
@@ -180,14 +180,15 @@ Displays interest revenue, default counts, delinquent clients, credit grade dist
 ```text
 Banking-Loan-Analytics-Dashboard/
 │
-├── Banking_Loan_Analytics.pbix
+├── Banking Loan Analytics Dashboard.pbix
 │
-├── Banking_Loan_Data.xlsx
+├── Banking_Loan_analytics_data.xlsx
 │
-├── screenshots/
-│   ├── dashboard-1.png
-│   ├── dashboard-2.png
-│   └── dashboard-3.png
+├── Dashboard_1_Executive_Overview.png
+│
+├── Dashboard_2_Branch_Performance_Risk_Analysis.png
+│
+├── Dashboard_3_Credit_Grade_Monthly_Trends.png
 │
 └── README.md
 ```
@@ -195,8 +196,8 @@ Banking-Loan-Analytics-Dashboard/
 ## 8. How to Use This Project
 
 1. Clone this repository or download the project files.
-2. Download `Banking_Loan_Analytics.pbix` and `Banking_Loan_Data.xlsx`.
-3. Open the PBIX file using Microsoft Power BI Desktop.
+2. Download `Banking Loan Analytics Dashboard.pbix` and `Banking_Loan_analytics_data.xlsx`.
+3. Open the Power BI file using Microsoft Power BI Desktop.
 4. If required, update the Excel data source path in Power BI.
 5. Use the interactive slicers to explore loan performance across states, branches, months, years, loan statuses, and credit grades.
 
@@ -205,5 +206,3 @@ Banking-Loan-Analytics-Dashboard/
 This project demonstrates how Microsoft Excel and Power BI can be used to analyze banking loan data and develop an interactive business intelligence dashboard.
 
 It provides insights into loan disbursements, collections, branch performance, customer demographics, and credit risk metrics to support data-driven business decisions.
-
-
